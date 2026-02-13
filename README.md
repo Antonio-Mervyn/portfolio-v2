@@ -18,7 +18,7 @@ npm run dev
 1. Push this repo to GitHub.
 2. Go to https://vercel.com/new and import the repo.
 3. Framework preset: **Next.js**. No extra settings needed.
-4. Deploy — Vercel will build and host it.
+4. Deploy - Vercel will build and host it.
 
 ## Customize
 
